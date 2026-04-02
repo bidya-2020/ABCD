@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | ABCD</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header { background: #333; color: #fff; padding: 16px; }
+    nav a { color: #fff; margin-right: 16px; text-decoration: none; }
+    main { padding: 24px; }
+    footer { text-align: center; padding: 16px; background:#f0f0f0; }
+    .card { background:#fff; border:1px solid #ddd; border-radius:6px; padding:24px; max-width:600px; margin-top:16px; }
+    .card label { display:block; margin-top:12px; }
+    .card input, .card textarea { width:100%; padding:8px; margin-top:4px; box-sizing:border-box; }
+    .card button { margin-top:16px; padding:10px 16px; background:#333; color:#fff; border:none; cursor:pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Contact ABCD</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Let’s talk</h2>
+    <p>Send us a message and we’ll respond within one business day.</p>
+    <div class="card">
+      <form>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com" />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell us more"></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+    <p>Or email us at <a href="mailto:info@abcd.example">info@abcd.example</a>.</p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ABCD. All rights reserved.</p>
+  </footer>
+</body>
+</html>
