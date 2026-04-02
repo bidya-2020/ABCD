@@ -3,18 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact | ABCD</title>
-  <style>
-    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
-    header { background: #333; color: #fff; padding: 16px; }
-    nav a { color: #fff; margin-right: 16px; text-decoration: none; }
-    main { padding: 24px; }
-    footer { text-align: center; padding: 16px; background:#f0f0f0; }
-    .card { background:#fff; border:1px solid #ddd; border-radius:6px; padding:24px; max-width:600px; margin-top:16px; }
-    .card label { display:block; margin-top:12px; }
-    .card input, .card textarea { width:100%; padding:8px; margin-top:4px; box-sizing:border-box; }
-    .card button { margin-top:16px; padding:10px 16px; background:#333; color:#fff; border:none; cursor:pointer; }
-  </style>
+  <title>ABCD | Contact</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header>
@@ -28,27 +18,50 @@
   </header>
 
   <main>
-    <h2>Let’s talk</h2>
-    <p>Send us a message and we’ll respond within one business day.</p>
-    <div class="card">
-      <form>
-        <label for="name">Name</label>
-        <input type="text" id="name" name="name" placeholder="Your name" />
+    <section class="hero">
+      <h2>Let's talk</h2>
+      <p>Have a project in mind? We'd love to hear about it. Fill out the form or reach out directly—we respond within one business day.</p>
+    </section>
 
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" placeholder="your@email.com" />
+    <div class="two-column">
+      <section class="card">
+        <h3>Send us a message</h3>
+        <form>
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="Jane Doe" required />
 
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="5" placeholder="Tell us more"></textarea>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="hello@example.com" required />
 
-        <button type="submit">Send Message</button>
-      </form>
+          <label for="company">Organization</label>
+          <input type="text" id="company" name="company" placeholder="Your company" />
+
+          <label for="message">Project message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us what you want to build" required></textarea>
+
+          <button type="submit">Submit request</button>
+        </form>
+      </section>
+
+      <section class="info">
+        <h3>Contact info</h3>
+        <p><strong>ABCD Digital Consultancy</strong></p>
+        <p>
+          Email: <a href="mailto:connect@abcd.example">connect@abcd.example</a><br />
+          Phone: +1 (555) 123-4567<br />
+          Address: 420 Innovation Drive, Suite 204, Cityland
+        </p>
+
+        <h3>Quick links</h3>
+        <ul>
+          <li><a href="services.html">Our services</a></li>
+          <li><a href="about.html">About our team</a></li>
+          <li><a href="index.html">Back to home</a></li>
+        </ul>
+      </section>
     </div>
-    <p>Or email us at <a href="mailto:info@abcd.example">info@abcd.example</a>.</p>
   </main>
 
-  <footer>
-    <p>&copy; 2026 ABCD. All rights reserved.</p>
-  </footer>
+  <footer>&copy; 2026 ABCD · Conversations that lead to outcomes.</footer>
 </body>
 </html>

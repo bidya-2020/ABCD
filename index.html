@@ -1,25 +1,10 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ABCD | Home</title>
-  <style>
-    body { margin:0; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; background:#f4f7fb; color:#1c1e22; }
-    header { background:#0f2a5f; color:#fff; padding:16px 24px; position:sticky; top:0; z-index:1000; }
-    header h1 { margin:0; font-size:26px; }
-    nav { margin-top:10px; }
-    nav a { color:#cfe0ff; text-decoration:none; margin-right:18px; font-weight:600; }
-    nav a:hover { color:#fff; }
-    .hero { max-width:1120px; margin:28px auto; background:#fff; padding:32px; border-radius:10px; box-shadow:0 6px 20px rgba(18,26,46,.08); }
-    .hero h2 { margin-top:0; color:#0f2a5f; }
-    .hero p { line-height:1.7; }
-    .figure-wrap { margin:24px 0; text-align:center; }
-    .figure-wrap img { max-width:100%; height:auto; border-radius:8px; border:1px solid #d2dce9; }
-    .content-section { max-width:1120px; margin:24px auto; display:grid; gap:20px; }
-    .card { background:#fff; padding:20px; border-radius:10px; border:1px solid #e1e7ef; box-shadow:0 2px 6px rgba(25,48,92,.06); }
-    footer { text-align:center; padding:16px 0; margin-top:36px; color:#6a7182; }
-  </style>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header>
@@ -40,10 +25,10 @@
 
     <section class="figure-wrap">
       <img src="mmp_parisar.jpeg" alt="MMP Parisar" />
-      <p style="color:#5d6f8f; margin-top:8px; font-size:14px;">MMP Parisar — flagship project moment</p>
+      <figcaption>MMP Parisar — flagship project moment</figcaption>
     </section>
 
-    <section class="content-section">
+    <section class="grid">
       <article class="card">
         <h3>Latest launch: MMP Parisar</h3>
         <p>We recently launched MMP Parisar, a community platform tailored for metropolitan planning and sustainable public engagement. Users can share ideas, map problems, and co-create solutions.</p>
@@ -61,7 +46,8 @@
 
       <article class="card">
         <h3>Get started</h3>
-        <p>Explore our services and discover how we can support your next project. Start with a 15-minute clarity call and we’ll deliver a no-nonsense roadmap.</p>
+        <p>Explore our services and discover how we can support your next project. Start with a 15-minute clarity call and we'll deliver a no-nonsense roadmap.</p>
+        <p><a href="contact.html">Contact us today →</a></p>
       </article>
     </section>
   </main>

@@ -3,14 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Services | ABCD</title>
-  <style>
-    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
-    header { background: #333; color: #fff; padding: 16px; }
-    nav a { color: #fff; margin-right: 16px; text-decoration: none; }
-    main { padding: 24px; }
-    footer { text-align: center; padding: 16px; background:#f0f0f0; }
-  </style>
+  <title>ABCD | Services</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header>
@@ -24,18 +18,42 @@
   </header>
 
   <main>
-    <h2>What we offer</h2>
-    <ul>
-      <li>Web Development: custom sites, e-commerce, CMS integration</li>
-      <li>Mobile Apps: iOS + Android with native and cross-platform options</li>
-      <li>Brand Strategy: positioning, identity, UX/UI design</li>
-      <li>Support & Maintenance: long-term hosting, updates, monitoring</li>
-    </ul>
-    <p><a href="contact.html">Contact us</a> to start a project tailored to your needs.</p>
+    <section class="hero">
+      <h2>What we do</h2>
+      <p>End-to-end digital solutions from strategy through growth. We design, build, and scale products that solve real problems.</p>
+    </section>
+
+    <section>
+      <div class="grid">
+        <article class="card">
+          <h3>Product Strategy & Research</h3>
+          <p>Market testing, stakeholder alignment, user personas, and prioritized roadmaps. We validate success criteria before one line of code is written.</p>
+        </article>
+
+        <article class="card">
+          <h3>UI/UX Design</h3>
+          <p>Design systems, high-fidelity prototypes, WCAG accessibility and design tokens for reusable components.</p>
+        </article>
+
+        <article class="card">
+          <h3>Web & Mobile Development</h3>
+          <p>React, Vue, Angular, Flutter, and native iOS/Android. Scalable architectures, CI/CD, and API-first microservices.</p>
+        </article>
+
+        <article class="card">
+          <h3>Launch & Growth</h3>
+          <p>Monitoring, analytics, data-driven optimization, and conversion-focused feature releases (A/B tests, engagement campaigns).</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h3>Ready to start?</h3>
+      <p>Contact us for a project proposal, effort estimate, and a clear MVP plan. Turn your concept into live product momentum.</p>
+      <p><a href="contact.html">Go to Contact page →</a></p>
+    </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 ABCD. All rights reserved.</p>
-  </footer>
+  <footer>&copy; 2026 ABCD · Services designed for growth.</footer>
 </body>
 </html>
